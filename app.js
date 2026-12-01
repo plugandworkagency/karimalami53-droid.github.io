@@ -1117,7 +1117,8 @@ function initMortgageSimulator() {
             }
         }
 
-        const totalCredit = mensualite * mois;
+        const totalCredit = Math.round(mensualite * mois);
+        const coutInterets = Math.max(0, totalCredit - emprunt);
         // Taux d'endettement bancaire usuel au Maroc (~40% à 45%, base de calcul 42%)
         const salaireRecommande = mensualite > 0 ? (mensualite / 0.42) : 0;
 
@@ -1157,6 +1158,9 @@ function initMortgageSimulator() {
 
         const resEmp = document.getElementById('res-emprunt');
         if (resEmp) resEmp.innerText = formatDH(emprunt) + " DH";
+
+        const resInterets = document.getElementById('res-interets');
+        if (resInterets) resInterets.innerText = formatDH(coutInterets) + " DH";
 
         const resFrais = document.getElementById('res-frais');
         if (resFrais) resFrais.innerText = formatDH(fraisAcquisition) + " DH";
