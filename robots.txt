@@ -5,6 +5,7 @@ User-agent: *
 Allow: /
 Allow: /assets/
 Allow: /style.css
+Allow: /editorial.css
 Allow: /app.js
 Allow: /sitemap.xml
 

@@ -1,674 +1,860 @@
 <!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>plugandworkagency | Immobilier d'Exception & Programmes Neufs Casablanca</title>
-    <meta name="description" content="plugandworkagency à Casablanca : Immobilier de prestige, programmes neufs éligibles à l'aide de l'État, et commercialisation exclusive pour promoteurs.">
-    
-    <!-- Open Graph / WhatsApp / Social Share -->
+    <title>Plug &amp; Work Agency | Programmes Neufs &amp; Immobilier à Casablanca</title>
+    <meta name="description" content="Plug & Work Agency à Casablanca : commercialisation exclusive de programmes neufs, logements éligibles à l'Aide Directe de l'État et courtage immobilier.">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://karimalami53-droid.github.io/">
-    <meta property="og:site_name" content="plugandworkagency">
+    <meta property="og:url" content="https://plugandworkagency.github.io/">
+    <meta property="og:site_name" content="Plug & Work Agency">
     <meta property="og:locale" content="fr_MA">
-    <meta property="og:title" content="plugandworkagency | Immobilier d'Exception & Programmes Neufs Casablanca">
-    <meta property="og:description" content="Immobilier de prestige, programmes neufs éligibles à l'Aide Directe de l'État (< 700k DH), et commercialisation exclusive pour promoteurs à Casablanca.">
-    <meta property="og:image" content="https://plugandworkagency.netlify.app/assets/images/plug_and_work_profile_400x400.png">
-    
-    <!-- Google Fonts: Instrument Serif, Playfair Display & Plus Jakarta Sans -->
+    <meta property="og:title" content="Plug & Work Agency | Programmes Neufs &amp; Immobilier à Casablanca">
+    <meta property="og:description" content="Commercialisation exclusive de résidences neuves à Casablanca (Résidence Oumel, Gloria 2, Victoria Square) et biens résidentiels sélectionnés.">
+    <meta property="og:image" content="https://plugandworkagency.github.io/assets/properties/oumel/01_reveal_hero.jpg">
+
+    <!-- Google Fonts: Cormorant Garamond & Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            corePlugins: {
-                preflight: false,
-            },
-            theme: {
-                extend: {
-                    colors: {
-                        midnight: '#05070A',
-                        'midnight-card': '#0B0F17',
-                        'midnight-surface': '#0F1623',
-                        'electric-blue': '#0066FF',
-                        'cantaloupe': '#FF8A5B',
-                        'emerald-wa': '#10B981',
-                    },
-                    fontFamily: {
-                        serif: ['"Instrument Serif"', '"Playfair Display"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'Inter', 'sans-serif'],
-                    }
-                }
-            }
-        };
-    </script>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="editorial.css">
     <link rel="icon" type="image/svg+xml" href="assets/images/monogram_pw_icon.svg">
-    <style>
-        .font-serif, h1, h2, .editorial-heading {
-            font-family: 'Instrument Serif', 'Playfair Display', Georgia, serif;
-        }
-        body, button, input, select, textarea, .font-sans {
-            font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-        }
-    </style>
 </head>
-<body class="bg-[#05070A] text-slate-100 font-sans antialiased selection:bg-[#0066FF] selection:text-white min-h-screen">
+<body>
 
-    <!-- 1. TOP BAR DE RÉASSURANCE -->
-    <div class="bg-[#030508] text-slate-300 text-xs sm:text-sm py-2 px-4 border-b border-white/10">
-        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-            <div class="flex flex-wrap items-center justify-center sm:justify-start gap-3">
-                <span>📍 17 Place Charles Nicole, Casablanca</span>
-                <span class="hidden md:inline text-slate-600">•</span>
-                <span>✨ <strong class="text-white">plugandworkagency</strong> : <em class="text-slate-400">« Here to bring solutions »</em></span>
-                <span class="hidden md:inline text-slate-600">•</span>
-                <span>📋 ICE : 003280032000039</span>
-            </div>
-            <div class="flex items-center gap-4">
-                <a href="tel:+212661060796" class="hover:text-[#FF8A5B] transition font-medium">📞 06 61 06 07 96</a>
-                <a href="https://wa.me/212661060796?text=Bonjour%20plugandworkagency,%20je%20souhaite%20des%20informations." target="_blank" class="bg-emerald-600 hover:bg-emerald-500 text-white px-3.5 py-1 rounded-full text-xs font-semibold transition flex items-center gap-1.5 shadow-sm">
-                    💬 WhatsApp Direct
-                </a>
-            </div>
-        </div>
-    </div>
-
-    <!-- HEADER / NAVBAR PRINCIPALE -->
-    <header class="sticky top-0 z-40 bg-[#05070A]/90 backdrop-blur-xl shadow-lg border-b border-white/10" id="header">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-            <!-- Logo -->
-            <a href="#" class="flex items-center gap-2" aria-label="Accueil plugandworkagency">
-                <img src="assets/images/logo_masterpiece_horizontal_light.svg" alt="plugandworkagency Logo" class="h-10 w-auto" onerror="this.style.display='none'; document.getElementById('fallback-logo').style.display='block';">
-                <span id="fallback-logo" class="text-xl font-extrabold tracking-tight text-white font-serif" style="display:none;">plugandworkagency</span>
+    <!-- HEADER ÉPURÉ SUR UNE LIGNE -->
+    <header class="site-header" id="header">
+        <div class="container header-inner">
+            <!-- Marque -->
+            <a href="#" class="brand-mark" aria-label="Accueil Plug & Work Agency">
+                <svg class="brand-svg" viewBox="0 0 236 176" fill="none" stroke="currentColor" aria-hidden="true">
+                    <path d="M 65 35 L 65 21 L 73 21 L 73 31" stroke-width="5" stroke-linecap="butt"/>
+                    <polyline points="54,39 110,11 166,39" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                    <path d="M 26 39 L 26 165" stroke-width="6.5" stroke-linecap="square"/>
+                    <path d="M 26 39 L 58 39 C 90 39 90 101 58 101 L 26 101" stroke-width="6.5" stroke-linejoin="miter"/>
+                    <polyline points="58,39 112,165 166,39" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                    <polyline points="102,39 156,165 210,39" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+                </svg>
+                <span class="brand-text">
+                    <span class="brand-name">PLUG &amp; WORK</span>
+                    <span class="brand-sub">AGENCY</span>
+                </span>
             </a>
 
-            <!-- Menu Desktop -->
-            <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
-                <a href="#biens" class="hover:text-[#0066FF] transition">Nos Biens</a>
-                <a href="#programmes" class="hover:text-[#0066FF] transition">Programmes Neufs</a>
-                <a href="projet-oumel.html#lotsSection" class="hover:text-[#FF8A5B] transition text-[#FF8A5B] font-semibold">✨ Oumel Résidence (Ferme Bretonne)</a>
-                <a href="projet-gloria.html#lotsSection" class="hover:text-[#0066FF] transition text-slate-300">🏢 Gloria 2 (12 Lots)</a>
-                <a href="#services" class="hover:text-[#0066FF] transition">Services Promoteurs</a>
-                <a href="#simulateur" class="hover:text-[#0066FF] transition">Simulateur Crédit</a>
-                <a href="#contact" class="hover:text-[#0066FF] transition">Contact</a>
+            <!-- Navigation Desktop (5 entrées max) -->
+            <nav class="main-nav" aria-label="Navigation principale">
+                <div class="nav-item">
+                    <a href="#programmes" class="nav-link">
+                        <span>Programmes Neufs</span>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </a>
+                    <div class="nav-dropdown" role="menu">
+                        <a href="projet-oumel.html#lotsSection" class="nav-dropdown-link" role="menuitem">
+                            <span class="nav-dropdown-title">Résidence Oumel</span>
+                            <span class="nav-dropdown-meta">Ferme Bretonne • F2 &amp; F3 dès 1 496 000 DH</span>
+                        </a>
+                        <a href="projet-gloria.html#lotsSection" class="nav-dropdown-link" role="menuitem">
+                            <span class="nav-dropdown-title">Résidence Gloria 2</span>
+                            <span class="nav-dropdown-meta">Oulad Azzouz • Aide de l'État dès 627 200 DH</span>
+                        </a>
+                        <a href="#programme-victoria" class="nav-dropdown-link" role="menuitem">
+                            <span class="nav-dropdown-title">Victoria Square</span>
+                            <span class="nav-dropdown-meta">Bouskoura • 95 à 152 m² dès 831 300 DH</span>
+                        </a>
+                    </div>
+                </div>
+                <a href="#biens" class="nav-link">Biens Sélectionnés</a>
+                <a href="#services" class="nav-link">Promoteurs</a>
+                <a href="#simulateur" class="nav-link">Simulateur</a>
+                <a href="#contact" class="nav-link">Contact</a>
             </nav>
 
-            <!-- CTA Header + Mobile Toggle -->
-            <div class="flex items-center gap-3">
-                <a href="#estimation" class="hidden sm:inline-flex bg-[#0066FF] hover:bg-[#0052cc] text-white px-4 py-2.5 rounded-xl text-sm font-semibold transition shadow-[0_0_20px_rgba(0,102,255,0.35)]">
-                    ✨ Estimer Mon Bien
+            <!-- Actions Droite -->
+            <div class="header-actions">
+                <a href="tel:+212661060796" class="header-phone">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                    </svg>
+                    <span>06 61 06 07 96</span>
                 </a>
-                <button class="lg:hidden p-2 text-slate-200 mobile-toggle" id="mobileToggle" aria-label="Menu Mobile" aria-expanded="false">
-                    <span class="bar bar-1"></span>
-                    <span class="bar bar-2"></span>
-                    <span class="bar bar-3"></span>
+                <a href="#estimation" class="btn btn-primary btn-sm header-cta">Estimer un bien</a>
+                <button type="button" class="mobile-menu-btn" id="mobileToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobileDrawer">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="3" y1="7" x2="21" y2="7"/>
+                        <line x1="3" y1="17" x2="21" y2="17"/>
+                    </svg>
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Full-Screen Mobile Drawer Menu -->
-    <div class="mobile-drawer" id="mobileDrawer">
-        <div class="drawer-header">
-            <img src="assets/images/logo_masterpiece_horizontal_light.svg" alt="plugandworkagency" class="drawer-logo">
-            <button class="drawer-close" id="drawerClose" aria-label="Fermer le menu">&times;</button>
-        </div>
-        <div class="drawer-body">
-            <nav class="drawer-nav">
-                <a href="#biens" class="drawer-link active">💎 Catalogue Biens de Prestige</a>
-                <a href="#programmes" class="drawer-link">🏗️ Programmes Neufs &amp; Résidences</a>
-                <a href="projet-oumel.html#lotsSection" class="drawer-link" style="color: #FF8A5B; font-weight: 700;">✨ Oumel Résidence (Ferme Bretonne)</a>
-                <a href="projet-gloria.html#lotsSection" class="drawer-link">🏢 Annonces Gloria 2 (12 Lots)</a>
-                <a href="#services" class="drawer-link">🤝 Services Promoteurs</a>
-                <a href="#simulateur" class="drawer-link">📊 Simulateur Crédit</a>
-                <a href="#estimation" class="drawer-link highlight-gold">✨ Faire Estimer Mon Bien</a>
-                <a href="#contact" class="drawer-link">📍 Contact</a>
-            </nav>
-            <div class="drawer-contact-card">
-                <div class="drawer-contact-title">Besoin d'un Conseil Immobilier ?</div>
-                <div class="drawer-contact-btns">
-                    <a href="tel:0661060796" class="btn btn-call-mobile">📞 06 61 06 07 96</a>
-                    <a href="https://wa.me/212661060796?text=Bonjour%20plugandworkagency" target="_blank" class="btn btn-wa-mobile">💬 WhatsApp 7j/7</a>
+    <!-- MENU MOBILE PLEIN ÉCRAN MINIMALISTE -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-modal="true" role="dialog" aria-label="Menu mobile">
+        <div>
+            <div class="drawer-top">
+                <span class="brand-text">
+                    <span class="brand-name">PLUG &amp; WORK</span>
+                    <span class="brand-sub">AGENCY • CASABLANCA</span>
+                </span>
+                <button type="button" class="drawer-close" id="drawerClose" aria-label="Fermer le menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="drawer-nav" aria-label="Navigation mobile">
+                <a href="#programmes" class="drawer-link">Programmes Neufs</a>
+                <div class="drawer-sublinks">
+                    <a href="projet-oumel.html#lotsSection" class="drawer-sublink">Résidence Oumel — Ferme Bretonne</a>
+                    <a href="projet-gloria.html#lotsSection" class="drawer-sublink">Résidence Gloria 2 — Oulad Azzouz</a>
+                    <a href="#programme-victoria" class="drawer-sublink">Victoria Square — Bouskoura</a>
                 </div>
+                <a href="#biens" class="drawer-link">Biens Sélectionnés</a>
+                <a href="#services" class="drawer-link">Promoteurs</a>
+                <a href="#simulateur" class="drawer-link">Simulateur Crédit</a>
+                <a href="#estimation" class="drawer-link">Estimer un bien</a>
+                <a href="#contact" class="drawer-link">Contact</a>
+            </nav>
+        </div>
+
+        <div class="drawer-footer">
+            <div class="drawer-contact-row">
+                <a href="tel:+212661060796" class="btn btn-outline btn-sm">06 61 06 07 96</a>
+                <a href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20souhaite%20des%20informations." target="_blank" rel="noopener" class="btn btn-primary btn-sm">WhatsApp direct</a>
             </div>
         </div>
     </div>
-    <div class="drawer-backdrop" id="drawerBackdrop"></div>
 
-    <!-- 2. HERO SECTION & POSITIONNEMENT HARMONISÉ -->
-    <section class="relative bg-[#05070A] text-white py-20 lg:py-28 overflow-hidden">
-        <!-- Ambiance lumineuse / Glow Effects -->
-        <div class="absolute -top-32 left-1/2 -translate-x-1/2 w-[720px] h-[720px] bg-[#0066FF]/20 rounded-full blur-[140px] pointer-events-none"></div>
-        <div class="absolute top-24 left-1/2 -translate-x-1/2 w-[380px] h-[380px] bg-[#FF8A5B]/15 rounded-full blur-[100px] pointer-events-none"></div>
-        <div class="absolute inset-0 opacity-15 bg-[radial-gradient(#0066FF_1px,transparent_1px)] [background-size:20px_20px] pointer-events-none"></div>
+    <main>
 
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="max-w-3xl mx-auto text-center">
-                <!-- Badge Cantaloupe Orange Accent -->
-                <div class="inline-flex items-center gap-2 bg-[#FF8A5B]/10 border border-[#FF8A5B]/30 text-[#FF8A5B] px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-6 shadow-[0_0_15px_rgba(255,138,91,0.2)]">
-                    EXCELLENCE IMMOBILIÈRE • CASABLANCA &amp; MAROC
-                </div>
-                <!-- Grand Titre Editorial Serif -->
-                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-normal sm:font-medium tracking-tight mb-6 leading-tight text-white">
-                    L'Immobilier d'Exception &amp; Programmes Neufs Clés en Main
-                </h1>
-                <p class="text-base sm:text-lg text-slate-300 mb-10 leading-relaxed font-sans max-w-2xl mx-auto">
-                    « Here to bring solutions » — De la commercialisation exclusive de grands projets neufs (éligibles Aide de l'État) aux villas et appartements de prestige à Casablanca.
-                </p>
-
-                <!-- Moteur de recherche multicritères Glassmorphism -->
-                <div class="bg-white/[0.04] backdrop-blur-xl p-4 sm:p-5 rounded-2xl border border-white/10 shadow-2xl grid grid-cols-1 sm:grid-cols-3 gap-3 text-left">
+        <!-- 1. HERO SECTION ASYMÉTRIQUE & ÉDITORIAL -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <!-- Texte Éditorial & Moteur de Recherche -->
                     <div>
-                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Zone / Localisation</label>
-                        <select id="searchLoc" class="w-full bg-[#0B0F17] text-white px-3.5 py-2.5 rounded-xl border border-white/15 text-sm focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF]">
-                            <option value="all">Toutes les zones</option>
-                            <option value="Ferme Bretonne">Ferme Bretonne (Oumel Résidence)</option>
-                            <option value="Racine">Racine / Triangle d'Or (Ben Kaddour)</option>
-                            <option value="Dar Bouazza">Dar Bouazza / Oulad Azzouz</option>
-                            <option value="Aïn Diab">Aïn Diab / Anfa</option>
-                            <option value="CFC">Casablanca Finance City (CFC)</option>
-                            <option value="Bouskoura">Bouskoura Ville Verte</option>
-                        </select>
-                    </div>
-                    <div>
-                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Type de Bien</label>
-                        <select id="searchType" class="w-full bg-[#0B0F17] text-white px-3.5 py-2.5 rounded-xl border border-white/15 text-sm focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF]">
-                            <option value="all">Tous types</option>
-                            <option value="programme">Programme Neuf &amp; Aide État</option>
-                            <option value="appartement">Appartement Standing</option>
-                            <option value="villa">Villa &amp; Prestige</option>
-                        </select>
-                    </div>
-                    <div class="flex items-end">
-                        <a href="#biens" id="btnExploreCatalogue" class="w-full bg-[#0066FF] hover:bg-[#0052cc] text-white font-bold py-2.5 px-4 rounded-xl text-sm transition text-center shadow-[0_0_25px_rgba(0,102,255,0.4)] flex items-center justify-center gap-2">
-                            <span>🔍 Explorer le Catalogue</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
+                        <span class="eyebrow">Cabinet immobilier • Casablanca</span>
+                        <h1 class="hero-title">
+                            Commercialisation de programmes neufs et transactions résidentielles à Casablanca
+                        </h1>
+                        <p class="hero-subtitle">
+                            Plug &amp; Work Agency accompagne les acquéreurs et les promoteurs casablancais : commercialisation en mandat exclusif de résidences neuves et vente de villas et d'appartements titrés.
+                        </p>
 
-            <!-- Chiffres de Réassurance -->
-            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-12 border-t border-white/10 text-center">
-                <div>
-                    <div class="text-3xl sm:text-4xl font-extrabold text-[#10B981] mb-1 font-sans">+15 M DH</div>
-                    <div class="text-xs sm:text-sm text-slate-400">Biens Commercialisés</div>
-                </div>
-                <div>
-                    <div class="text-3xl sm:text-4xl font-extrabold text-[#0066FF] mb-1 font-sans">21 Jours</div>
-                    <div class="text-xs sm:text-sm text-slate-400">Délai Moyen de Vente</div>
-                </div>
-                <div>
-                    <div class="text-3xl sm:text-4xl font-extrabold text-[#FF8A5B] mb-1 font-sans">98%</div>
-                    <div class="text-xs sm:text-sm text-slate-400">Clients Satisfaits</div>
-                </div>
-                <div>
-                    <div class="text-3xl sm:text-4xl font-extrabold text-[#0066FF] mb-1 font-sans">100%</div>
-                    <div class="text-xs sm:text-sm text-slate-400">Accompagnement Notarié</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 3. SECTION PROGRAMMES NEUFS & RÉSIDENCES AU MAROC -->
-    <section id="programmes" class="py-20 bg-[#05070A] text-white border-t border-white/10 relative overflow-hidden">
-        <!-- Ambient Blue Glow -->
-        <div class="absolute -top-32 right-0 w-[500px] h-[500px] bg-[#0066FF]/10 rounded-full blur-[140px] pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-[#FF8A5B] font-semibold text-xs uppercase tracking-widest">COMMERCIALISATION EXCLUSIVE</span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-white mt-2 tracking-tight">Programmes Neufs &amp; Résidences</h2>
-                <p class="text-slate-400 mt-3 text-sm sm:text-base">Du logement moyen standing éligible à l'Aide Directe de l'État aux résidences contemporaines de standing.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Projet Oumel Résidence (Ferme Bretonne) - NOUVEAU LANCEMENT EXCLUSIF -->
-                <div class="bg-white/[0.03] backdrop-blur-xl rounded-3xl overflow-hidden border border-[#0066FF]/40 flex flex-col justify-between hover:border-[#0066FF] hover:shadow-[0_0_35px_rgba(0,102,255,0.3)] transition duration-500 relative">
-                    <span class="absolute top-0 right-0 bg-gradient-to-l from-[#FF8A5B] to-[#FF6B4A] text-slate-950 text-[10px] font-black uppercase tracking-widest px-4 py-1 rounded-bl-xl shadow-lg z-20">
-                        ⭐ EXCLUSIVITÉ
-                    </span>
-                    <div>
-                        <!-- Couverture avec ouverture instantanée de la modale lightbox au clic -->
-                        <div class="relative h-64 overflow-hidden bg-black/60 cursor-pointer group" onclick="openPropertyModal('oumel')" title="Cliquez pour ouvrir la galerie 3D complète">
-                            <img id="oumelShowcaseImg" src="assets/properties/oumel/02_facade.jpg" alt="Résidence Oumel" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.src='assets/properties/oumel/01_reveal_hero.jpg'">
-                            <span id="oumelShowcaseTag" class="absolute top-4 left-4 bg-[#FF8A5B] text-slate-950 text-xs font-bold px-3.5 py-1.5 rounded-full shadow-lg">
-                                ✨ NOUVEAU LANCEMENT EXCLUSIF
-                            </span>
-                            <span class="absolute bottom-4 right-4 bg-black/75 backdrop-blur-sm text-white text-xs font-medium px-3 py-1.5 rounded-full border border-white/10 shadow transition group-hover:bg-[#0066FF]">
-                                🏢 15 Lots Dispo &amp; 6 Renders
-                            </span>
-                        </div>
-                        <div class="p-8">
-                            <div id="oumelShowcaseLoc" class="text-xs text-[#FF8A5B] font-semibold mb-1 uppercase tracking-wider">📍 Casablanca • Ferme Bretonne (Ghandi / Tramway)</div>
-                            <h3 id="oumelShowcaseTitle" class="font-serif text-2xl sm:text-3xl font-normal text-white mb-3 hover:text-[#FF8A5B] cursor-pointer transition" onclick="openPropertyModal('oumel')">Résidence Oumel</h3>
-                            <p id="oumelShowcaseDesc" class="text-slate-300 text-sm mb-6 leading-relaxed">
-                                Résidence contemporaine intime de standing (20 appartements F2 &amp; F3). Terrasses privatives jusqu'à 43 m², marbre au sol, climatisation réversible gainée et parking titré en sous-sol inclus.
-                            </p>
-                            <div class="bg-white/[0.04] rounded-2xl p-4 space-y-2 text-sm text-slate-300 mb-6 border border-white/10">
-                                <div>💰 Prix indicatif : Dès <strong id="oumelShowcasePrice" class="text-[#FF8A5B] font-bold">1 496 000 DH</strong> (F2 Attique)</div>
-                                <div>🔑 15 Lots encore disponibles • F3 dès 1 581 000 DH</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-8 pt-0 flex flex-wrap gap-3">
-                        <a href="projet-oumel.html#lotsSection" class="flex-1 px-4 py-3.5 bg-[#0066FF] hover:bg-[#0052cc] text-white rounded-xl text-sm font-bold text-center transition shadow-md flex items-center justify-center gap-1.5">
-                            🏢 Voir les 20 Lots
-                        </a>
-                        <button type="button" onclick="openPropertyModal('oumel')" class="px-4 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/15 rounded-xl text-sm font-semibold transition shadow-sm flex items-center justify-center gap-1.5 cursor-pointer">
-                            📸 Renders 3D
-                        </button>
-                        <a id="oumelShowcaseWa" href="https://wa.me/212661060796?text=Bonjour,%20je%20souhaite%20la%20documentation%20et%20la%20grille%20des%20lots%20sur%20Oumel%20Résidence" target="_blank" class="px-4 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-center rounded-xl font-semibold text-sm transition shadow-sm flex items-center justify-center gap-1">
-                            💬 WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projet Gloria 2 (Aide de l'État) -->
-                <div class="bg-white/[0.03] backdrop-blur-xl rounded-3xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-[#0066FF]/50 hover:shadow-[0_0_35px_rgba(0,102,255,0.2)] transition duration-500">
-                    <div>
-                        <!-- Couverture avec ouverture instantanée de la modale lightbox au clic -->
-                        <div class="relative h-64 overflow-hidden bg-black/60 cursor-pointer group" onclick="openPropertyModal('gloria')" title="Cliquez pour ouvrir la galerie photo complète">
-                            <img src="assets/properties/gloria_residence.jpg" alt="Résidence Gloria 2" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.src='https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80'">
-                            <span class="absolute top-4 left-4 bg-emerald-600 text-white text-xs font-bold px-3.5 py-1.5 rounded-full shadow-lg">
-                                🏛️ ÉLIGIBLE AIDE DIRECTE DE L'ÉTAT (&lt; 700k DH)
-                            </span>
-                            <span class="absolute bottom-4 right-4 bg-black/75 backdrop-blur-sm text-white text-xs font-medium px-3 py-1.5 rounded-full border border-white/10 shadow transition group-hover:bg-[#0066FF]">
-                                🏢 12 Lots &amp; 23 Photos
-                            </span>
-                        </div>
-                        <div class="p-8">
-                            <div class="text-xs text-slate-400 font-semibold mb-1 uppercase tracking-wider">📍 Casablanca • Oulad Azzouz (Axe Dar Bouazza)</div>
-                            <h3 class="font-serif text-2xl sm:text-3xl font-normal text-white mb-3 hover:text-[#FF8A5B] cursor-pointer transition" onclick="openPropertyModal('gloria')">Résidence Gloria 2</h3>
-                            <p class="text-slate-300 text-sm mb-6 leading-relaxed">
-                                Complexe résidentiel et commercial de premier plan. Lots disponibles à 9 800 DH/m². Les appartements F3 de 64 m² (dès 627 200 DH) bénéficient pleinement du dispositif d'aide à l'acquisition.
-                            </p>
-                            <div class="bg-white/[0.04] rounded-2xl p-4 space-y-2 text-sm text-slate-300 mb-6 border border-white/10">
-                                <div>💰 Prix indicatif : Dès <strong class="text-[#FF8A5B] font-bold">627 200 DH</strong> (9 800 DH/m²)</div>
-                                <div>🔑 Titres fonciers individuels disponibles • 12 Lots</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-8 pt-0 flex flex-wrap gap-3">
-                        <a href="projet-gloria.html#lotsSection" class="flex-1 px-4 py-3.5 bg-[#0066FF] hover:bg-[#0052cc] text-white rounded-xl text-sm font-bold text-center transition shadow-md flex items-center justify-center gap-1.5">
-                            🏢 Voir les 12 Lots
-                        </a>
-                        <button type="button" onclick="openPropertyModal('gloria')" class="px-4 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/15 rounded-xl text-sm font-semibold transition shadow-sm flex items-center justify-center gap-1.5 cursor-pointer">
-                            📸 Photos &amp; Plans
-                        </button>
-                        <a href="https://wa.me/212661060796?text=Bonjour,%20je%20souhaite%20la%20documentation%20et%20les%20plans%20sur%20le%20Projet%20Gloria%202" target="_blank" class="px-4 py-3.5 bg-emerald-600 hover:bg-emerald-500 text-white text-center rounded-xl font-semibold text-sm transition shadow-sm flex items-center justify-center gap-1">
-                            💬 WhatsApp
-                        </a>
-                    </div>
-                </div>
-
-                <!-- Projet Victoria Square (Standing) -->
-                <div class="bg-white/[0.03] backdrop-blur-xl rounded-3xl overflow-hidden border border-white/10 flex flex-col justify-between hover:border-[#0066FF]/50 hover:shadow-[0_0_35px_rgba(0,102,255,0.2)] transition duration-500">
-                    <div>
-                        <!-- Couverture avec ouverture instantanée de la modale lightbox au clic -->
-                        <div class="relative h-64 overflow-hidden bg-black/60 cursor-pointer group" onclick="openPropertyModal('victoria')" title="Cliquez pour ouvrir la galerie photo complète">
-                            <img src="assets/properties/victoria/victoria_crea_1.png" alt="Projet Victoria Square" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" onerror="this.src='https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80'">
-                            <span class="absolute top-4 left-4 bg-[#FF8A5B] text-slate-950 text-xs font-bold px-3.5 py-1.5 rounded-full shadow-lg">
-                                ✨ HAUT STANDING &amp; PRESTIGE
-                            </span>
-                            <span class="absolute bottom-4 right-4 bg-black/75 backdrop-blur-sm text-white text-xs font-medium px-3 py-1.5 rounded-full border border-white/10 shadow transition group-hover:bg-[#0066FF]">
-                                📸 5 Photos &amp; Plans
-                            </span>
-                        </div>
-                        <div class="p-8">
-                            <div class="text-xs text-slate-400 font-semibold mb-1 uppercase tracking-wider">📍 Casablanca Périphérie Sud • Bouskoura</div>
-                            <h3 class="font-serif text-2xl sm:text-3xl font-normal text-white mb-3 hover:text-[#FF8A5B] cursor-pointer transition" onclick="openPropertyModal('victoria')">Projet Victoria Square</h3>
-                            <p class="text-slate-300 text-sm mb-6 leading-relaxed">
-                                Appartements contemporains de 95 m² à 152 m² dotés de superbes terrasses ensoleillées, stationnement titré en sous-sol et finitions nobles pour un cadre de vie familial privilégié.
-                            </p>
-                            <div class="bg-white/[0.04] rounded-2xl p-4 space-y-2 text-sm text-slate-300 mb-6 border border-white/10">
-                                <div>💰 Investissement : Dès <strong class="text-[#FF8A5B] font-bold">831 300 DH</strong></div>
-                                <div>📈 Fort potentiel de valorisation patrimoniale</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="p-8 pt-0 flex flex-wrap gap-3">
-                        <button type="button" onclick="openPropertyModal('victoria')" class="w-full sm:w-auto px-5 py-3.5 bg-white/10 hover:bg-white/20 text-white border border-white/15 rounded-xl text-sm font-semibold transition shadow-sm cursor-pointer">
-                            💎 Voir Disponibilités &amp; Photos
-                        </button>
-                        <a href="https://wa.me/212661060796?text=Bonjour,%20je%20souhaite%20recevoir%20les%20disponibilités%20sur%20Victoria%20Square" target="_blank" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white text-center py-3.5 rounded-xl font-semibold text-sm transition shadow-sm flex items-center justify-center gap-2">
-                            <span>💬 WhatsApp Commercial</span>
-                        </a>
-                        <a href="tel:+212661060796" class="px-5 py-3.5 border border-white/15 hover:bg-white/10 text-slate-200 rounded-xl text-sm font-semibold transition">
-                            📞 Appeler
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SECTION CATALOGUE DE BIENS CASABLANCA -->
-    <section id="biens" class="py-20 bg-[#05070A] text-white border-t border-white/10 relative overflow-hidden">
-        <!-- Ambient Blue Glow -->
-        <div class="absolute -bottom-32 left-0 w-[500px] h-[500px] bg-[#0066FF]/10 rounded-full blur-[140px] pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-12">
-                <span class="text-[#FF8A5B] font-semibold text-xs uppercase tracking-widest">PORTFOLIO IMMOBILIER CASABLANCA</span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-white mt-2 tracking-tight">Nos Biens Disponibles</h2>
-                <p class="text-slate-400 mt-3 text-sm sm:text-base">Sélection exclusive de villas contemporaines, appartements titrés et opportunités d'investissement.</p>
-            </div>
-
-            <!-- Filtres interactifs par catégorie -->
-            <div class="flex flex-wrap justify-center gap-2 mb-10" id="propertyFilters">
-                <button type="button" class="filter-btn active px-4 py-2 rounded-full text-xs font-semibold bg-[#0066FF] text-white transition shadow-[0_0_15px_rgba(0,102,255,0.4)]" data-filter="all">Tous nos Biens</button>
-                <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10 transition" data-filter="villa">Villas de Prestige</button>
-                <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10 transition" data-filter="appartement">Appartements &amp; Penthouses</button>
-                <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10 transition" data-filter="programme">Programmes Neufs</button>
-                <button type="button" class="filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-white/5 text-slate-300 border border-white/10 hover:bg-white/10 transition" data-filter="studio">Studios Rendement</button>
-            </div>
-
-            <!-- Grille dynamique des biens alimentée par JavaScript -->
-            <div class="properties-grid" id="propertiesGrid">
-                <!-- Chargé dynamiquement par app.js -->
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. SIMULATEUR DE CRÉDIT IMMOBILIER EN DIRHAMS (DH) -->
-    <section id="simulateur" class="py-20 bg-[#05070A] text-white border-y border-white/10 relative overflow-hidden">
-        <!-- Ambient Blue & Cantaloupe Glow -->
-        <div class="absolute -top-24 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-[#0066FF]/10 rounded-full blur-[140px] pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-16">
-                <span class="text-[#FF8A5B] font-semibold text-xs uppercase tracking-widest">OUTIL BANCAIRE MAROC</span>
-                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal text-white mt-2 tracking-tight">Simulateur de Crédit Immobilier</h2>
-                <p class="text-slate-400 mt-3 text-sm sm:text-base">Calculez instantanément vos mensualités bancaires en Dirhams (DH) pour préparer votre projet en toute sérénité.</p>
-            </div>
-
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start bg-white/[0.03] backdrop-blur-xl p-6 sm:p-10 rounded-3xl shadow-2xl border border-white/10">
-                <!-- Formulaire de Saisie (7 colonnes) -->
-                <div class="lg:col-span-7 space-y-6">
-                    <div>
-                        <label class="block text-sm font-semibold text-slate-300 mb-2">Prix du Bien (DH) : <span id="val-prix" class="text-[#FF8A5B] font-bold">1 250 000</span> DH</label>
-                        <input type="range" id="input-prix" min="300000" max="6000000" step="50000" value="1250000" class="w-full h-2 bg-white/10 rounded-lg appearance-none cursor-pointer accent-[#0066FF]">
-                    </div>
-
-                    <div>
-                        <label class="block text-sm font-semibold text-slate-300 mb-2">Apport Personnel (DH) : <span id="val-apport" class="text-[#0066FF] font-bold">250 000</span> DH</label>
-                        <input type="range" id="input-apport" min="0" max="3000000" step="25000" value="250000" class="w-full h-2 bg-white/10 rounded-lg appearance-none cursor-pointer accent-[#0066FF]">
-                    </div>
-
-                    <div>
-                        <label class="block text-sm font-semibold text-slate-300 mb-2">Durée du Crédit : <span id="val-duree" class="text-[#0066FF] font-bold">20</span> Ans (<span id="val-mois">240</span> mois)</label>
-                        <input type="range" id="input-duree" min="5" max="25" step="1" value="20" class="w-full h-2 bg-white/10 rounded-lg appearance-none cursor-pointer accent-[#0066FF]">
-                    </div>
-
-                    <div>
-                        <label class="block text-sm font-semibold text-slate-300 mb-2">Taux d'Intérêt Annuel Estimé : <span id="val-taux" class="text-[#0066FF] font-bold">4.50</span> %</label>
-                        <input type="range" id="input-taux" min="3.0" max="7.0" step="0.1" value="4.5" class="w-full h-2 bg-white/10 rounded-lg appearance-none cursor-pointer accent-[#0066FF]">
-                    </div>
-                </div>
-
-                <!-- Résultats (5 colonnes) -->
-                <div class="lg:col-span-5 bg-[#090D15] text-white p-6 sm:p-8 rounded-2xl flex flex-col justify-between shadow-xl border border-white/10 relative overflow-hidden">
-                    <div class="absolute -top-16 -right-16 w-48 h-48 bg-[#0066FF]/20 rounded-full blur-3xl pointer-events-none"></div>
-
-                    <div class="relative z-10">
-                        <div class="text-slate-400 text-xs uppercase tracking-wider mb-1">Estimation Mensualité</div>
-                        <div class="text-4xl sm:text-5xl font-extrabold text-[#10B981] mb-6 font-sans"><span id="res-mensualite">6 326</span> <span class="text-base sm:text-lg font-normal text-slate-400">DH / mois</span></div>
-
-                        <div class="space-y-3 border-t border-white/10 pt-4 text-sm">
-                            <div class="flex justify-between">
-                                <span class="text-slate-400">Montant Emprunté :</span>
-                                <strong id="res-emprunt" class="text-white">1 000 000 DH</strong>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-slate-400">Coût Total du Crédit :</span>
-                                <strong id="res-total" class="text-white">1 518 240 DH</strong>
-                            </div>
-                            <div class="flex justify-between">
-                                <span class="text-slate-400">Salaire Net Recommandé :</span>
-                                <strong id="res-salaire" class="text-emerald-400">14 050 DH/mois</strong>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="mt-8 pt-4 border-t border-white/10 relative z-10">
-                        <p class="text-xs text-slate-400 mb-4">💡 plugandworkagency négocie pour vous les meilleurs taux auprès des banques partenaires.</p>
-                        <a id="btn-valider-financement" href="https://wa.me/212661060796?text=Bonjour,%20j'ai%20effectué%20une%20simulation%20sur%20votre%20site%20et%20je%20souhaite%20un%20plan%20de%20financement." target="_blank" class="block w-full bg-emerald-600 hover:bg-emerald-500 text-white text-center py-3.5 rounded-xl font-bold text-sm transition shadow-lg cursor-pointer">
-                            Valider Mon Plan de Financement
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. SECTION B2B "SERVICES PROMOTEURS" & FORMULAIRE D'ESTIMATION -->
-    <section id="services" class="py-20 bg-[#05070A] text-white border-t border-white/10 relative overflow-hidden">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                <!-- Argumentaire B2B (6 colonnes) -->
-                <div class="lg:col-span-6">
-                    <span class="text-[#FF8A5B] font-semibold text-xs uppercase tracking-widest">Expertise B2B &amp; Commercialisation</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-normal mt-2 mb-6 leading-tight">Accélérez la Vente de Vos Programmes Immobiliers</h2>
-                    <p class="text-slate-300 text-base leading-relaxed mb-8">
-                        plugandworkagency offre aux promoteurs marocains une prise en charge complète : ingénierie de lancement, structuration financière (BFR), marketing digital chirurgical, et force de vente dédiée sur site.
-                    </p>
-
-                    <div class="grid grid-cols-2 gap-6 mb-8">
-                        <div class="bg-white/[0.04] p-5 rounded-2xl border border-white/10">
-                            <div class="text-3xl font-extrabold text-[#10B981] mb-1 font-sans">21 Jours</div>
-                            <div class="text-xs text-slate-400">Délai moyen de concrétisation de vente</div>
-                        </div>
-                        <div class="bg-white/[0.04] p-5 rounded-2xl border border-white/10">
-                            <div class="text-3xl font-extrabold text-[#0066FF] mb-1 font-sans">100%</div>
-                            <div class="text-xs text-slate-400">Sécurisation du parcours notarié &amp; VEFA</div>
-                        </div>
-                    </div>
-
-                    <a href="https://wa.me/212661060796?text=Bonjour,%20je%20suis%20promoteur%20immobilier%20et%20je%20souhaite%20discuter%20de%20la%20commercialisation%20de%20mon%20projet." target="_blank" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-4 rounded-xl font-bold text-sm transition shadow-lg">
-                        <span>💬 Discuter d'un partenariat promoteur</span>
-                    </a>
-                </div>
-
-                <!-- Formulaire Estimation Propriétaire (6 colonnes) -->
-                <div id="estimation" class="lg:col-span-6 bg-white/[0.03] backdrop-blur-xl text-white p-8 sm:p-10 rounded-3xl shadow-2xl border border-white/10">
-                    <h3 class="font-serif text-2xl sm:text-3xl font-normal mb-2">Faire Estimer Mon Bien</h3>
-                    <p class="text-slate-400 text-sm mb-6">Propriétaire à Casablanca ou environs ? Obtenez une estimation précise basée sur les transactions réelles du marché.</p>
-
-                    <form id="formEstimation" action="https://formsubmit.co/info@plugandworkagency.com" method="POST" class="space-y-4">
-                        <div>
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Nom &amp; Prénom</label>
-                            <input type="text" id="estNom" name="nom" required class="w-full px-4 py-3 bg-[#0B0F17] border border-white/15 rounded-xl text-sm text-white focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF] placeholder-slate-500" placeholder="Ex: Karim Alami">
-                        </div>
-                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                            <div>
-                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Téléphone / WhatsApp</label>
-                                <input type="tel" id="estTel" name="telephone" required class="w-full px-4 py-3 bg-[#0B0F17] border border-white/15 rounded-xl text-sm text-white focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF] placeholder-slate-500" placeholder="Ex: 06 61 XX XX XX">
-                            </div>
-                            <div>
-                                <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Type de Bien</label>
-                                <select id="estTypeBien" name="type_bien" class="w-full px-4 py-3 bg-[#0B0F17] border border-white/15 rounded-xl text-sm text-white focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF]">
-                                    <option value="Appartement">Appartement</option>
-                                    <option value="Villa">Villa / Maison</option>
-                                    <option value="Terrain">Terrain</option>
-                                    <option value="Commercial">Local Commercial</option>
+                        <!-- Barre de recherche minimaliste -->
+                        <div class="search-bar" role="search" aria-label="Recherche de biens immobiliers">
+                            <div class="search-field">
+                                <label for="searchLoc" class="search-label">Quartier</label>
+                                <select id="searchLoc" class="search-select">
+                                    <option value="all">Toutes les zones</option>
+                                    <option value="Ferme Bretonne">Ferme Bretonne</option>
+                                    <option value="Racine">Racine / Triangle d'Or</option>
+                                    <option value="Dar Bouazza">Dar Bouazza / Oulad Azzouz</option>
+                                    <option value="Aïn Diab">Aïn Diab / Anfa</option>
+                                    <option value="CFC">Casablanca Finance City</option>
+                                    <option value="Bouskoura">Bouskoura</option>
                                 </select>
                             </div>
-                        </div>
-                        <div>
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-1.5">Quartier / Localisation à Casablanca</label>
-                            <input type="text" id="estLocalisation" name="localisation" class="w-full px-4 py-3 bg-[#0B0F17] border border-white/15 rounded-xl text-sm text-white focus:outline-none focus:border-[#0066FF] focus:ring-1 focus:ring-[#0066FF] placeholder-slate-500" placeholder="Ex: Anfa, Dar Bouazza, Racine...">
-                        </div>
 
-                        <button type="submit" class="w-full bg-[#0066FF] hover:bg-[#0052cc] text-white font-bold py-3.5 rounded-xl text-sm transition shadow-[0_0_25px_rgba(0,102,255,0.4)] cursor-pointer">
-                            Envoyer ma demande d'estimation
-                        </button>
-                    </form>
+                            <div class="search-field">
+                                <label for="searchType" class="search-label">Typologie</label>
+                                <select id="searchType" class="search-select">
+                                    <option value="all">Tous les biens</option>
+                                    <option value="programme">Programme neuf</option>
+                                    <option value="appartement">Appartement</option>
+                                    <option value="villa">Villa</option>
+                                    <option value="studio">Studio</option>
+                                </select>
+                            </div>
+
+                            <div class="search-field">
+                                <label for="searchBudget" class="search-label">Budget max</label>
+                                <select id="searchBudget" class="search-select">
+                                    <option value="all">Indifférent</option>
+                                    <option value="800000">Jusqu'à 800 000 DH</option>
+                                    <option value="1600000">Jusqu'à 1 600 000 DH</option>
+                                    <option value="2500000">Jusqu'à 2 500 000 DH</option>
+                                    <option value="4000000">Jusqu'à 4 000 000 DH</option>
+                                </select>
+                            </div>
+
+                            <button type="button" id="btnExploreCatalogue" class="btn btn-primary btn-sm">
+                                Rechercher
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Photographie Architecturale Plein Cadre -->
+                    <div class="hero-media">
+                        <div class="hero-photo-frame">
+                            <img src="assets/properties/oumel/02_facade.jpg" alt="Façade architecturale de la Résidence Oumel à Ferme Bretonne, Casablanca">
+                        </div>
+                        <div class="hero-photo-caption">
+                            <span>Résidence Oumel — Ferme Bretonne, Casablanca</span>
+                            <a href="projet-oumel.html#lotsSection" class="link-subtle">Découvrir le programme</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3 Repères Factuels (Sans Vanity Metrics) -->
+                <div class="hero-anchors">
+                    <div class="anchor-item">
+                        <span class="anchor-label">Mandats neufs</span>
+                        <span class="anchor-text">3 programmes commercialisés en exclusivité à Casablanca</span>
+                    </div>
+                    <div class="anchor-item">
+                        <span class="anchor-label">Cadre juridique &amp; VEFA</span>
+                        <span class="anchor-text">Vérification des titres fonciers et dossiers Aide Directe de l'État</span>
+                    </div>
+                    <div class="anchor-item">
+                        <span class="anchor-label">Ancrage territorial</span>
+                        <span class="anchor-text">Ferme Bretonne, Racine, Dar Bouazza, Oulad Azzouz, Bouskoura</span>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- FOOTER -->
-    <footer id="contact" class="bg-[#030507] text-slate-400 py-12 border-t border-white/10 text-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-6">
-            <div>
-                <div class="text-white font-serif text-xl font-normal mb-1">plugandworkagency</div>
-                <p class="text-xs text-slate-500">17 Place Charles Nicole, Résidence Pasteur, Casablanca • ICE : 003280032000039</p>
+        <!-- 2. PROGRAMMES NEUFS EN COMMERCIALISATION (RYTHME ÉDITORIAL) -->
+        <section id="programmes" class="section-editorial">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="eyebrow">Commercialisation directe promoteur</span>
+                        <h2 class="section-title">Programmes Neufs &amp; Résidences</h2>
+                    </div>
+                    <p class="section-lead">
+                        Tarifs promoteur officiels sans commission acquéreur, du logement moyen standing éligible à l'Aide Directe de l'État aux résidences contemporaines de quartier.
+                    </p>
+                </div>
+
+                <!-- Programme Principal en Grand Format Horizontal : Résidence Oumel -->
+                <article class="program-featured" id="programme-oumel">
+                    <div class="program-featured-media" onclick="openPropertyModal('oumel')">
+                        <img id="oumelShowcaseImg" src="assets/properties/oumel/04_balcons.jpg" alt="Balcons et terrasses de la Résidence Oumel à Ferme Bretonne" loading="lazy" onerror="this.src='assets/properties/oumel/02_facade.jpg'">
+                    </div>
+
+                    <div class="program-featured-body">
+                        <div>
+                            <span class="program-tag">Exclusivité</span>
+                            <h3 id="oumelShowcaseTitle" class="program-title" onclick="openPropertyModal('oumel')">Résidence Oumel</h3>
+                            <p class="program-desc">
+                                Située à Ferme Bretonne à proximité immédiate du boulevard Ghandi et du tramway, cette résidence intimiste compte 20 appartements F2 et F3 avec terrasses privatives jusqu'à 43 m². Finitions en marbre au sol, climatisation réversible gainée et place de parking titrée en sous-sol incluse.
+                            </p>
+                        </div>
+
+                        <div class="program-specs">
+                            <div class="spec-cell">
+                                <span class="spec-label">Quartier</span>
+                                <span class="spec-value">Ferme Bretonne (Ghandi / Tramway)</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Typologies</span>
+                                <span class="spec-value">F2 &amp; F3 (49 à 115 m²)</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">Disponibilité</span>
+                                <span class="spec-value">15 lots disponibles sur 20</span>
+                            </div>
+                            <div class="spec-cell">
+                                <span class="spec-label">À partir de</span>
+                                <span id="oumelShowcasePrice" class="spec-value">1 496 000 DH (F2) • 1 581 000 DH (F3)</span>
+                            </div>
+                        </div>
+
+                        <div class="program-actions">
+                            <a href="projet-oumel.html#lotsSection" class="btn btn-primary">Consulter les lots</a>
+                            <a href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20souhaite%20recevoir%20le%20dossier%20et%20la%20grille%20des%20lots%20de%20la%20R%C3%A9sidence%20Oumel." target="_blank" rel="noopener" class="link-subtle">Demander le dossier WhatsApp</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Grille Asymétrique des 2 Autres Programmes -->
+                <div class="program-secondary-grid">
+                    <!-- Résidence Gloria 2 -->
+                    <article class="program-card" id="programme-gloria">
+                        <div class="program-card-media" onclick="openPropertyModal('gloria')">
+                            <img id="gloriaShowcaseImg" src="assets/properties/gloria_residence.jpg" alt="Façade de la Résidence Gloria 2 à Oulad Azzouz" loading="lazy">
+                        </div>
+                        <div class="program-card-body">
+                            <div>
+                                <span class="program-tag">Éligible Aide de l'État</span>
+                                <h3 id="gloriaShowcaseTitle" class="program-title" onclick="openPropertyModal('gloria')">Résidence Gloria 2</h3>
+                                <p class="program-desc">
+                                    Ensemble résidentiel et commercial sur l'axe Dar Bouazza / Errahma à tarif promoteur fixe de 9 800 DH/m². Les appartements F3 de 64 m² à 627 200 DH respectent le plafond de 700 000 DH requis pour l'Aide Directe au Logement. Titres fonciers individuels disponibles.
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="program-specs" style="margin-bottom: 24px;">
+                                    <div class="spec-cell">
+                                        <span class="spec-label">Quartier</span>
+                                        <span class="spec-value">Oulad Azzouz (Axe Dar Bouazza)</span>
+                                    </div>
+                                    <div class="spec-cell">
+                                        <span class="spec-label">Typologies</span>
+                                        <span class="spec-value">F3 (64 à 108 m²) &amp; locaux</span>
+                                    </div>
+                                    <div class="spec-cell">
+                                        <span class="spec-label">Disponibilité</span>
+                                        <span class="spec-value">12 lots titrés</span>
+                                    </div>
+                                    <div class="spec-cell">
+                                        <span class="spec-label">À partir de</span>
+                                        <span id="gloriaShowcasePrice" class="spec-value">627 200 DH (9 800 DH/m²)</span>
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <a href="projet-gloria.html#lotsSection" class="btn btn-primary">Consulter les lots</a>
+                                    <a href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20souhaite%20recevoir%20le%20dossier%20de%20la%20R%C3%A9sidence%20Gloria%202." target="_blank" rel="noopener" class="link-subtle">Demander le dossier WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Victoria Square -->
+                    <article class="program-card" id="programme-victoria">
+                        <div class="program-card-media" onclick="openPropertyModal('victoria')">
+                            <img id="victoriaShowcaseImg" src="assets/properties/victoria/victoria_photo_5.jpg" alt="Salon de réception du programme Victoria Square à Bouskoura" loading="lazy">
+                        </div>
+                        <div class="program-card-body">
+                            <div>
+                                <span class="program-tag">Résidence contemporaine</span>
+                                <h3 id="victoriaShowcaseTitle" class="program-title" onclick="openPropertyModal('victoria')">Projet Victoria Square</h3>
+                                <p class="program-desc">
+                                    Développement résidentiel en périphérie sud à Bouskoura proposant des appartements familiaux de 95 m² à 152 m² prolongés par des terrasses de 7 à 36 m², avec stationnement titré en sous-sol et finitions soignées.
+                                </p>
+                            </div>
+
+                            <div>
+                                <div class="program-specs" style="margin-bottom: 24px;">
+                                    <div class="spec-cell">
+                                        <span class="spec-label">Quartier</span>
+                                        <span class="spec-value">Périphérie Sud • Bouskoura</span>
+                                    </div>
+                                    <div class="spec-cell">
+                                        <span class="spec-label">Typologies</span>
+                                        <span class="spec-value">95 à 152 m² (2 à 4 ch.)</span>
+                                    </div>
+                                    <div class="spec-cell">
+                                        <span class="spec-label">Disponibilité</span>
+                                        <span class="spec-value">Lots sur grille promoteur</span>
+                                    </div>
+                                    <div class="spec-cell">
+                                        <span class="spec-label">À partir de</span>
+                                        <span id="victoriaShowcasePrice" class="spec-value">831 300 DH</span>
+                                    </div>
+                                </div>
+
+                                <div class="program-actions">
+                                    <button type="button" onclick="openPropertyModal('victoria')" class="btn btn-primary">Consulter les lots</button>
+                                    <a href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20souhaite%20recevoir%20le%20dossier%20sur%20Victoria%20Square%20%C3%A0%20Bouskoura." target="_blank" rel="noopener" class="link-subtle">Demander le dossier WhatsApp</a>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
             </div>
-            <div class="flex items-center gap-6 text-xs font-medium">
-                <a href="#biens" class="hover:text-white transition">Biens</a>
-                <a href="#programmes" class="hover:text-white transition">Programmes Neufs</a>
-                <a href="projet-oumel.html#lotsSection" class="hover:text-[#FF8A5B] transition text-[#FF8A5B]">Oumel Résidence</a>
-                <a href="projet-gloria.html#lotsSection" class="hover:text-white transition">Gloria 2</a>
-                <a href="#services" class="hover:text-white transition">Promoteurs</a>
-                <a href="#simulateur" class="hover:text-white transition">Simulateur</a>
-                <a href="https://wa.me/212661060796" target="_blank" class="text-emerald-400 hover:text-emerald-300 transition">WhatsApp 7j/7</a>
+        </section>
+
+        <!-- 3. CATALOGUE DES BIENS DISPONIBLES -->
+        <section id="biens" class="section-editorial">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="eyebrow">Portefeuille Casablanca &amp; environs</span>
+                        <h2 class="section-title">Biens Disponibles</h2>
+                    </div>
+                    <p class="section-lead">
+                        Villas, appartements titrés, programmes neufs et références louées ou cédées par l'agence.
+                    </p>
+                </div>
+
+                <!-- Filtres minimalistes sous forme d'onglets soulignés -->
+                <div class="filter-tabs" id="propertyFilters" role="tablist" aria-label="Filtrer les biens par catégorie">
+                    <button type="button" class="filter-tab active" data-filter="all" role="tab">Tous les biens</button>
+                    <button type="button" class="filter-tab" data-filter="villa" role="tab">Villas</button>
+                    <button type="button" class="filter-tab" data-filter="appartement" role="tab">Appartements</button>
+                    <button type="button" class="filter-tab" data-filter="programme" role="tab">Programmes neufs</button>
+                    <button type="button" class="filter-tab" data-filter="studio" role="tab">Studios</button>
+                </div>
+
+                <!-- Grille alimentée par app.js -->
+                <div class="properties-grid" id="propertiesGrid"></div>
             </div>
-            <div class="text-xs text-slate-600">
-                © 2026 plugandworkagency S.A.R.L. Tous droits réservés.
+        </section>
+
+        <!-- 4. SIMULATEUR DE CRÉDIT IMMOBILIER (SPÉCIALISTE MAROC) -->
+        <section id="simulateur" class="section-editorial">
+            <div class="container">
+                <div class="section-header-row">
+                    <div>
+                        <span class="eyebrow">Ingénierie financière • Maroc</span>
+                        <h2 class="section-title">Simulateur de Crédit Immobilier</h2>
+                    </div>
+                    <p class="section-lead">
+                        Estimez votre mensualité en dirhams, intégrez le barème officiel de l'Aide Directe au Logement et anticipez les frais d'acquisition.
+                    </p>
+                </div>
+
+                <div class="simulator-grid">
+                    <!-- Colonne Gauche : Contrôles -->
+                    <div class="simulator-controls">
+                        <div>
+                            <div class="sim-field-header">
+                                <label for="input-prix" class="sim-field-label">Prix du bien</label>
+                                <span class="sim-field-value"><span id="val-prix">1 250 000</span> DH</span>
+                            </div>
+                            <input type="range" id="input-prix" min="250000" max="6000000" step="25000" value="1250000" class="sim-range">
+                        </div>
+
+                        <div>
+                            <div class="sim-field-header">
+                                <label for="input-apport" class="sim-field-label">Apport personnel</label>
+                                <span class="sim-field-value"><span id="val-apport">250 000</span> DH</span>
+                            </div>
+                            <input type="range" id="input-apport" min="0" max="3000000" step="25000" value="250000" class="sim-range">
+                        </div>
+
+                        <div>
+                            <div class="sim-field-header">
+                                <label for="input-duree" class="sim-field-label">Durée du financement</label>
+                                <span class="sim-field-value"><span id="val-duree">20</span> ans (<span id="val-mois">240</span> mois)</span>
+                            </div>
+                            <input type="range" id="input-duree" min="5" max="25" step="1" value="20" class="sim-range">
+                        </div>
+
+                        <div>
+                            <div class="sim-field-header">
+                                <label for="input-taux" class="sim-field-label">Taux d'intérêt annuel</label>
+                                <span class="sim-field-value"><span id="val-taux">4.50</span> %</span>
+                            </div>
+                            <input type="range" id="input-taux" min="3.0" max="7.0" step="0.1" value="4.5" class="sim-range">
+                        </div>
+
+                        <!-- Interrupteur Aide Directe au Logement -->
+                        <div class="aide-toggle-box">
+                            <div>
+                                <div class="aide-toggle-title">Appliquer l'Aide Directe au Logement</div>
+                                <div id="aide-eligibility-hint" class="aide-toggle-desc">
+                                    100 000 DH si le bien est inférieur ou égal à 300 000 DH ; 70 000 DH entre 300 001 DH et 700 000 DH.
+                                </div>
+                            </div>
+                            <label class="switch-control" aria-label="Appliquer l'Aide Directe au Logement">
+                                <input type="checkbox" id="toggleAideEtat" checked>
+                                <span class="switch-slider"></span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Colonne Droite : Synthèse Chiffrée -->
+                    <div class="simulator-results">
+                        <div>
+                            <div class="sim-monthly-label">Mensualité estimée</div>
+                            <div class="sim-monthly-amount">
+                                <span id="res-mensualite">5 000</span> <span class="sim-monthly-unit">DH / mois</span>
+                            </div>
+
+                            <div class="sim-summary-table">
+                                <div class="sim-row">
+                                    <span class="sim-row-label">Aide Directe au Logement</span>
+                                    <span id="res-aide" class="sim-row-value is-aid">Non éligible (&gt; 700 000 DH)</span>
+                                </div>
+                                <div class="sim-row">
+                                    <span class="sim-row-label">Montant emprunté</span>
+                                    <span id="res-emprunt" class="sim-row-value">1 000 000 DH</span>
+                                </div>
+                                <div class="sim-row">
+                                    <span class="sim-row-label">Frais d'acquisition estimés (~6,5 %)</span>
+                                    <span id="res-frais" class="sim-row-value">81 250 DH</span>
+                                </div>
+                                <div class="sim-row">
+                                    <span class="sim-row-label">Coût total du crédit</span>
+                                    <span id="res-total" class="sim-row-value">1 518 359 DH</span>
+                                </div>
+                                <div class="sim-row">
+                                    <span class="sim-row-label">Revenu net recommandé (endettement ~42 %)</span>
+                                    <span id="res-salaire" class="sim-row-value">15 063 DH / mois</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div>
+                            <p class="sim-note">
+                                Les frais d'acquisition (~6,5 % à titre indicatif : droits d'enregistrement, conservation foncière et honoraires de notaire) s'ajoutent à l'apport personnel. Plug &amp; Work Agency vous accompagne dans le montage des dossiers auprès des banques partenaires.
+                            </p>
+                            <a id="btn-valider-financement" href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20souhaite%20%C3%A9tudier%20un%20plan%20de%20financement." target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                                Étudier ce financement sur WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. SECTION PROMOTEURS B2B (RUPTURE VISUELLE SOMBRE) -->
+        <section id="services" class="section-developers">
+            <div class="container">
+                <div class="dev-layout">
+                    <div>
+                        <span class="eyebrow">Pôle Promotion Immobilière</span>
+                        <h2 class="section-title">Commercialisation dédiée pour promoteurs</h2>
+                    </div>
+                    <div>
+                        <p class="section-lead" style="margin-bottom: 24px;">
+                            Plug &amp; Work Agency intervient comme direction commerciale externalisée pour structurer le lancement, animer les ventes sur site et sécuriser chaque acte jusqu'à la remise des clés.
+                        </p>
+                        <a href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20suis%20promoteur%20immobilier%20et%20je%20souhaite%20convenir%20d'un%20entretien%20pour%20la%20commercialisation%20d'un%20programme." target="_blank" rel="noopener" class="btn btn-inverse">
+                            Convenir d'un rendez-vous promoteur
+                        </a>
+                    </div>
+                </div>
+
+                <div class="dev-steps">
+                    <div class="dev-step">
+                        <span class="dev-step-num">01</span>
+                        <h3 class="dev-step-title">Positionnement &amp; grille tarifaire</h3>
+                        <p class="dev-step-text">
+                            Analyse de la concurrence de quartier, segmentation par typologie et établissement d'une grille de prix cohérente par étage, exposition et surface annexe.
+                        </p>
+                    </div>
+                    <div class="dev-step">
+                        <span class="dev-step-num">02</span>
+                        <h3 class="dev-step-title">Identité projet &amp; acquisition digitale ciblée</h3>
+                        <p class="dev-step-text">
+                            Production des supports commerciaux (plaquette, page projet dédiée, plans lisibles) et campagnes d'acquisition qualifiées vers les acquéreurs résidents et MRE.
+                        </p>
+                    </div>
+                    <div class="dev-step">
+                        <span class="dev-step-num">03</span>
+                        <h3 class="dev-step-title">Force de vente dédiée sur site et suivi CRM</h3>
+                        <p class="dev-step-text">
+                            Permanence commerciale sur bureau de vente, qualification financière des prospects, visites guidées et reporting régulier des options et réservations.
+                        </p>
+                    </div>
+                    <div class="dev-step">
+                        <span class="dev-step-num">04</span>
+                        <h3 class="dev-step-title">Sécurisation VEFA, dossiers bancaires et signature notariée</h3>
+                        <p class="dev-step-text">
+                            Suivi des compromis et contrats VEFA, montage des dossiers de financement bancaire ou d'Aide Directe de l'État, et coordination notariale jusqu'à la livraison.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SECTION ANCRAGE LOCAL & CONFIANCE -->
+        <section id="approche" class="section-editorial">
+            <div class="container">
+                <div class="trust-grid">
+                    <div>
+                        <span class="eyebrow">Méthode de travail • Casablanca</span>
+                        <h2 class="section-title">Un accompagnement fondé sur la vérification</h2>
+                        <p class="section-lead" style="margin-top: 16px;">
+                            Installée place Charles Nicole à Casablanca, notre équipe privilégie la clarté contractuelle, la vérification documentaire et le suivi direct de chaque dossier.
+                        </p>
+
+                        <div class="pillars-list">
+                            <div class="pillar-row">
+                                <div class="pillar-title">Transparence des prix promoteurs</div>
+                                <div class="pillar-desc">
+                                    Sur nos résidences commercialisées en exclusivité, les acquéreurs bénéficient exactement de la grille tarifaire officielle du promoteur, sans aucun surcoût d'intermédiation.
+                                </div>
+                            </div>
+                            <div class="pillar-row">
+                                <div class="pillar-title">Vérification des titres fonciers</div>
+                                <div class="pillar-desc">
+                                    Chaque bien présenté fait l'objet d'un contrôle préalable des pièces : certificat de propriété, conformité cadastrale, situation hypothécaire et règlement de copropriété.
+                                </div>
+                            </div>
+                            <div class="pillar-row">
+                                <div class="pillar-title">Acquéreurs résidents &amp; MRE à distance</div>
+                                <div class="pillar-desc">
+                                    Visites filmées sur site, transmission des plans cotés, coordination avec les banques marocaines et suivi des procurations notariales pour les acheteurs basés à l'étranger.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <!-- EMPLACEMENT PHOTO AGENCE / ÉQUIPE :
+                             Remplacez le src ci-dessous par une vraie photographie du cabinet ou de l'équipe
+                             (ex. : assets/images/equipe-plug-and-work.jpg) puis mettez à jour la légende. -->
+                        <div class="office-photo-slot">
+                            <img src="assets/properties/oumel/03_salon.jpg" alt="Cabinet Plug & Work Agency — Casablanca" loading="lazy">
+                        </div>
+                        <div class="office-caption">
+                            Cabinet Plug &amp; Work Agency — 17 Place Charles Nicole, Résidence Pasteur, Casablanca (visuel d'attente à remplacer par la photographie du bureau).
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EMPLACEMENT AVIS CLIENTS VÉRIFIÉS :
+                     Remplacez les trois blocs ci-dessous par vos vrais retours clients (avis Google, lettres de remerciement ou attestations de signature) en conservant la structure HTML. -->
+                <div class="testimonials-block">
+                    <span class="eyebrow">Retours d'acquéreurs &amp; propriétaires</span>
+                    <div class="testimonials-grid">
+                        <blockquote class="testimonial-card">
+                            <p class="testimonial-quote">
+                                « Accompagnement rigoureux de la visite jusqu'à la signature devant notaire, avec transmission préalable du titre foncier et du règlement de copropriété. »
+                            </p>
+                            <footer>
+                                <div class="testimonial-author">[Nom à compléter — Avis client vérifié]</div>
+                                <div class="testimonial-context">Acquisition appartement • Racine, Casablanca</div>
+                            </footer>
+                        </blockquote>
+
+                        <blockquote class="testimonial-card">
+                            <p class="testimonial-quote">
+                                « Dossier d'Aide Directe de l'État monté sans délai supplémentaire au prix officiel de la grille promoteur, avec suivi bancaire complet. »
+                            </p>
+                            <footer>
+                                <div class="testimonial-author">[Nom à compléter — Avis client vérifié]</div>
+                                <div class="testimonial-context">Réservation F3 • Résidence Gloria 2, Oulad Azzouz</div>
+                            </footer>
+                        </blockquote>
+
+                        <blockquote class="testimonial-card">
+                            <p class="testimonial-quote">
+                                « Suivi à distance précis depuis l'étranger : visites en visioconférence sur chantier, vérification notariale et comptes rendus réguliers. »
+                            </p>
+                            <footer>
+                                <div class="testimonial-author">[Nom à compléter — Acquéreur MRE]</div>
+                                <div class="testimonial-context">Investissement locatif • Casablanca</div>
+                            </footer>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. FORMULAIRE D'ESTIMATION PROPRIÉTAIRE -->
+        <section id="estimation" class="section-editorial">
+            <div class="container">
+                <div class="estimation-grid">
+                    <div>
+                        <span class="eyebrow">Propriétaires à Casablanca</span>
+                        <h2 class="section-title">Estimer la valeur de votre bien</h2>
+                        <p class="section-lead" style="margin-top: 16px;">
+                            Vous envisagez de vendre ou de mettre en location un appartement, une villa ou un terrain à Casablanca ? Recevez une fourchette de valeur argumentée à partir des transactions récentes du secteur.
+                        </p>
+
+                        <div class="estimation-meta">
+                            <div><strong>Engagement de réponse :</strong> rappel et premier cadrage sous 24 heures ouvrées.</div>
+                            <div><strong>Bureau :</strong> 17 Place Charles Nicole, Résidence Pasteur, Casablanca.</div>
+                            <div><strong>Ligne directe :</strong> <a href="tel:+212661060796" class="link-subtle">06 61 06 07 96</a></div>
+                        </div>
+                    </div>
+
+                    <div class="estimation-form">
+                        <form id="formEstimation" action="https://formsubmit.co/info@plugandworkagency.com" method="POST">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="estNom" class="form-label">Nom et prénom</label>
+                                    <input type="text" id="estNom" name="nom" required class="form-input" placeholder="Karim Alami">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="estTel" class="form-label">Téléphone / WhatsApp</label>
+                                    <input type="tel" id="estTel" name="telephone" required class="form-input" placeholder="06 61 06 07 96">
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="estTypeBien" class="form-label">Type de bien</label>
+                                    <select id="estTypeBien" name="type_bien" class="form-select">
+                                        <option value="Appartement">Appartement</option>
+                                        <option value="Villa">Villa / Maison</option>
+                                        <option value="Terrain">Terrain</option>
+                                        <option value="Commercial">Local commercial</option>
+                                    </select>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="estSurface" class="form-label">Surface estimée (m²)</label>
+                                    <input type="number" id="estSurface" name="surface" min="20" class="form-input" placeholder="Ex. 140">
+                                </div>
+
+                                <div class="form-group full">
+                                    <label for="estLocalisation" class="form-label">Quartier ou adresse à Casablanca</label>
+                                    <input type="text" id="estLocalisation" name="localisation" class="form-input" placeholder="Racine, Ferme Bretonne, Anfa, Dar Bouazza...">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                Demander une estimation confidentielle
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- 8. FOOTER ARCHITECTURAL EN 4 COLONNES -->
+    <footer id="contact" class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <span class="brand-text">
+                        <span class="brand-name" style="color: var(--text-inverse);">PLUG &amp; WORK</span>
+                        <span class="brand-sub">AGENCY</span>
+                    </span>
+                    <p class="footer-address">
+                        Cabinet de commercialisation immobilière et de conseil en transaction.<br>
+                        17 Place Charles Nicole, Résidence Pasteur<br>
+                        Casablanca, Maroc
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="footer-heading">Navigation</h2>
+                    <div class="footer-links">
+                        <a href="#programmes">Programmes neufs</a>
+                        <a href="#biens">Biens sélectionnés</a>
+                        <a href="#services">Services promoteurs</a>
+                        <a href="#simulateur">Simulateur de crédit</a>
+                        <a href="#estimation">Estimer un bien</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-heading">Programmes Neufs</h2>
+                    <div class="footer-links">
+                        <a href="projet-oumel.html#lotsSection">Résidence Oumel — Ferme Bretonne</a>
+                        <a href="projet-gloria.html#lotsSection">Résidence Gloria 2 — Oulad Azzouz</a>
+                        <a href="#programme-victoria">Victoria Square — Bouskoura</a>
+                    </div>
+                </div>
+
+                <div>
+                    <h2 class="footer-heading">Contact Direct</h2>
+                    <div class="footer-links">
+                        <a href="tel:+212661060796">06 61 06 07 96</a>
+                        <a href="https://wa.me/212661060796?text=Bonjour%20Plug%20%26%20Work%20Agency%2C%20je%20souhaite%20entrer%20en%20contact%20avec%20un%20conseiller." target="_blank" rel="noopener">WhatsApp direct</a>
+                        <a href="mailto:info@plugandworkagency.com">info@plugandworkagency.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; 2026 Plug &amp; Work Agency S.A.R.L. • ICE : 003280032000039</span>
+                <button type="button" onclick="openLegalModal()" style="color: var(--text-inverse-muted); text-decoration: underline; text-underline-offset: 3px;">
+                    Mentions légales
+                </button>
             </div>
         </div>
     </footer>
 
-    <!-- Fenêtre Modale Plein Écran / Galerie Lightbox Split-View Haut de Gamme -->
-    <div id="photoModal" class="fixed inset-0 z-50 hidden bg-[#05070A]/95 backdrop-blur-2xl p-2 sm:p-4 md:p-6 overflow-y-auto" style="display: none !important;">
-        <div class="relative w-full max-w-7xl mx-auto my-auto min-h-[85vh] max-h-[95vh] bg-[#090D15]/95 border border-white/10 rounded-3xl shadow-[0_0_80px_rgba(0,102,255,0.2)] flex flex-col overflow-hidden">
-            
-            <!-- Top Bar Modale : Titre & Fermeture -->
-            <div class="flex items-center justify-between px-5 py-3.5 bg-black/40 border-b border-white/10 backdrop-blur-md flex-shrink-0">
-                <div class="flex items-center gap-3 min-w-0">
-                    <span id="modalTopBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-[#FF8A5B]/20 text-[#FF8A5B] border border-[#FF8A5B]/30 uppercase tracking-wider">
-                        Annonce Exclusive
-                    </span>
-                    <span id="modalPhotoCounter" class="text-xs font-semibold text-slate-400 bg-white/5 px-2.5 py-0.5 rounded-full border border-white/10">
-                        1 / 5 Photos
-                    </span>
-                    <span id="imageCounter" class="hidden">1 / 5</span>
+    <!-- MODALE GALERIE PHOTO SPLIT-VIEW -->
+    <div id="photoModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal-dialog">
+            <div class="modal-topbar">
+                <div class="modal-topbar-meta">
+                    <span id="modalTopBadge"></span>
+                    <span aria-hidden="true">/</span>
+                    <span id="modalPhotoCounter"></span>
                 </div>
-                
-                <button type="button" onclick="closeModal()" class="w-10 h-10 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white flex items-center justify-center text-2xl font-bold cursor-pointer transition border border-white/10" aria-label="Fermer la modale">
-                    &times;
+                <button type="button" onclick="closeModal()" class="modal-close-btn" aria-label="Fermer la fenêtre">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
                 </button>
             </div>
 
-            <!-- Corps Split-View : Gauche Carrousel, Droite Infos Détaillées -->
-            <div class="flex-1 grid grid-cols-1 lg:grid-cols-12 min-h-0 overflow-hidden">
-                
-                <!-- Colonne GAUCHE (ou HAUT sur Mobile) : Carrousel Photos Interactif (7 colonnes lg) -->
-                <div class="lg:col-span-7 xl:col-span-8 flex flex-col justify-between bg-black/50 min-h-[320px] sm:min-h-[420px] lg:min-h-0 relative overflow-hidden">
-                    
-                    <!-- Zone Centrale Photo HD -->
-                    <div class="relative flex-1 flex items-center justify-center p-3 select-none overflow-hidden">
-                        <!-- Bouton Précédent Flottant -->
-                        <button type="button" onclick="prevImage()" class="absolute left-3 sm:left-5 z-20 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-black/60 hover:bg-[#0066FF] text-white flex items-center justify-center text-2xl font-bold backdrop-blur-md border border-white/20 shadow-2xl transition hover:scale-110 cursor-pointer" aria-label="Photo précédente">
-                            &#8249;
+            <div class="modal-body">
+                <!-- Colonne Gauche : Carrousel -->
+                <div class="modal-gallery-col">
+                    <div class="modal-stage">
+                        <button type="button" onclick="prevImage()" class="modal-nav-arrow prev" aria-label="Photographie précédente">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="15 18 9 12 15 6"/>
+                            </svg>
                         </button>
-
-                        <!-- Image Principale HD -->
-                        <div class="relative w-full h-full flex items-center justify-center">
-                            <img id="modalMainImage" src="" alt="Photo du bien" class="max-h-[50vh] sm:max-h-[56vh] lg:max-h-[66vh] max-w-full object-contain rounded-2xl shadow-2xl transition duration-300">
-                            <!-- Légende dynamique -->
-                            <div id="modalImageCaption" class="absolute bottom-3 left-1/2 -translate-x-1/2 bg-black/75 backdrop-blur-md border border-white/15 px-4 py-1.5 rounded-full text-xs font-medium text-slate-200 shadow-xl text-center max-w-[90%] truncate">
-                                Légende photo
-                            </div>
-                        </div>
-
-                        <!-- Bouton Suivant Flottant -->
-                        <button type="button" onclick="nextImage()" class="absolute right-3 sm:right-5 z-20 w-11 h-11 sm:w-13 sm:h-13 rounded-full bg-black/60 hover:bg-[#0066FF] text-white flex items-center justify-center text-2xl font-bold backdrop-blur-md border border-white/20 shadow-2xl transition hover:scale-110 cursor-pointer" aria-label="Photo suivante">
-                            &#8250;
+                        <img id="modalMainImage" src="assets/properties/oumel/01_reveal_hero.jpg" alt="Photographie du bien" class="modal-main-img">
+                        <button type="button" onclick="nextImage()" class="modal-nav-arrow next" aria-label="Photographie suivante">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <polyline points="9 18 15 12 9 6"/>
+                            </svg>
                         </button>
                     </div>
-
-                    <!-- Ruban des Miniatures Cliquables en Bas du Carrousel -->
-                    <div class="bg-black/60 border-t border-white/10 p-2.5 backdrop-blur-md flex-shrink-0">
-                        <div id="modalThumbnailsStrip" class="flex items-center gap-2 overflow-x-auto py-1 px-1 scrollbar-thin scrollbar-thumb-white/20">
-                            <!-- Miniatures injectées en JS -->
-                        </div>
-                    </div>
+                    <div id="modalImageCaption" class="modal-caption"></div>
+                    <div id="modalThumbnailsStrip" class="modal-thumbs"></div>
                 </div>
 
-                <!-- Colonne DROITE : Informations Détaillées du Projet (5 colonnes lg) -->
-                <div class="lg:col-span-5 xl:col-span-4 flex flex-col justify-between p-6 sm:p-7 overflow-y-auto border-t lg:border-t-0 lg:border-l border-white/10 bg-white/[0.02]">
-                    <div class="space-y-5">
-                        <!-- Badge Cantaloupe Orange -->
-                        <div>
-                            <span id="modalBadge" class="inline-block bg-[#FF8A5B]/15 text-[#FF8A5B] border border-[#FF8A5B]/30 px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider">
-                                STATUT DU PROJET
-                            </span>
+                <!-- Colonne Droite : Fiche Technique -->
+                <div class="modal-info-col">
+                    <div>
+                        <span id="modalBadge" class="modal-badge"></span>
+                        <h3 id="modalTitle" class="modal-title"></h3>
+                        <div id="modalSubtitle" class="modal-subtitle"></div>
+
+                        <div class="modal-price-box">
+                            <span class="search-label">Prix</span>
+                            <span id="modalPriceTag" class="modal-price-value"></span>
                         </div>
 
-                        <!-- Titre en Police Serif -->
-                        <h3 id="modalTitle" class="font-serif text-2xl sm:text-3xl text-white font-normal sm:font-medium leading-snug tracking-tight">
-                            Titre du Projet
-                        </h3>
+                        <div id="modalQuickSpecs" class="modal-specs-grid"></div>
 
-                        <!-- Localisation -->
-                        <div id="modalSubtitle" class="text-xs sm:text-sm text-slate-400 flex items-center gap-1.5">
-                            📍 Localisation
-                        </div>
-
-                        <!-- Prix en DH -->
-                        <div class="p-3.5 rounded-2xl bg-white/[0.04] border border-white/10 flex items-baseline justify-between">
-                            <span class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Prix Demandé</span>
-                            <span id="modalPriceTag" class="text-xl sm:text-2xl font-extrabold text-[#FF8A5B] font-sans">
-                                Prix DH
-                            </span>
-                        </div>
-
-                        <!-- Caractéristiques Clés (Grid) -->
-                        <div>
-                            <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2.5">Caractéristiques du Bien</div>
-                            <div id="modalQuickSpecs" class="grid grid-cols-2 gap-2 text-xs">
-                                <!-- Injections dynamiques -->
-                            </div>
-                        </div>
-
-                        <!-- Points Forts / Features -->
                         <div id="modalFeaturesWrapper">
-                            <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-2">Points Forts</div>
-                            <div id="modalFeaturesList" class="flex flex-wrap gap-1.5">
-                                <!-- Injections dynamiques -->
-                            </div>
+                            <span class="form-label" style="margin-bottom: 10px;">Caractéristiques</span>
+                            <div id="modalFeaturesList" class="modal-features-list"></div>
                         </div>
 
-                        <!-- Description Complète -->
-                        <div>
-                            <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-1.5">Description Complète</div>
-                            <p id="modalDescription" class="text-xs sm:text-sm text-slate-300 leading-relaxed max-h-48 overflow-y-auto pr-1">
-                                Description...
-                            </p>
-                        </div>
+                        <p id="modalDescription" class="modal-description"></p>
 
-                        <!-- Lien Spécial (Gloria 12 lots, etc.) -->
-                        <div id="modalCadastreLink" class="hidden pt-1">
-                            <a href="projet-gloria.html#lotsSection" class="inline-flex items-center gap-2 text-xs font-bold text-[#FF8A5B] hover:underline bg-[#FF8A5B]/10 border border-[#FF8A5B]/30 px-3.5 py-2 rounded-xl">
-                                🏢 Voir directement les 12 lots &amp; annonces de Gloria 2 &rarr;
-                            </a>
+                        <!-- Lien dynamique strictement affiché si le programme possède une page dédiée -->
+                        <div id="modalCadastreLink" class="modal-cadastre-wrap hidden">
+                            <a id="modalCadastreAnchor" href="#" class="link-subtle"></a>
                         </div>
                     </div>
 
-                    <!-- En Bas de la Modale : CTA WhatsApp Dynamique + Appel Direct -->
-                    <div class="mt-6 pt-5 border-t border-white/10 space-y-2.5 flex-shrink-0">
-                        <a id="modalWhatsAppBtn" href="#" target="_blank" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3.5 px-4 rounded-xl text-sm transition shadow-lg flex items-center justify-center gap-2 cursor-pointer">
-                            💬 Contacter sur WhatsApp Direct
+                    <div class="modal-cta-stack">
+                        <a id="modalWhatsAppBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-full">
+                            Contacter sur WhatsApp
                         </a>
-                        <a id="modalCallBtn" href="tel:+212661060796" class="w-full bg-white/10 hover:bg-white/15 text-white font-semibold py-3 px-4 rounded-xl text-sm transition border border-white/15 flex items-center justify-center gap-2 cursor-pointer">
-                            📞 Appeler l'Agence (06 61 06 07 96)
+                        <a id="modalCallBtn" href="tel:+212661060796" class="btn btn-outline btn-full">
+                            Appeler le 06 61 06 07 96
                         </a>
                     </div>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODALE MENTIONS LÉGALES -->
+    <div id="legalModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="legalModalTitle">
+        <div class="legal-dialog">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--border-hairline);">
+                <h3 id="legalModalTitle" style="font-family: var(--font-serif); font-size: 28px; font-weight: 500;">Mentions légales</h3>
+                <button type="button" onclick="closeLegalModal()" class="modal-close-btn" aria-label="Fermer les mentions légales">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+            <div style="font-size: 14px; color: var(--text-secondary); line-height: 1.7; display: flex; flex-direction: column; gap: 14px;">
+                <p><strong style="color: var(--text-primary);">Éditeur du site :</strong> Plug &amp; Work Agency S.A.R.L., cabinet de commercialisation et de courtage immobilier.</p>
+                <p><strong style="color: var(--text-primary);">Siège social :</strong> 17 Place Charles Nicole, Résidence Pasteur, Casablanca, Maroc.</p>
+                <p><strong style="color: var(--text-primary);">Identifiant Commun de l'Entreprise (ICE) :</strong> 003280032000039.</p>
+                <p><strong style="color: var(--text-primary);">Contact :</strong> Téléphone 06 61 06 07 96 — Courriel info@plugandworkagency.com.</p>
+                <p><strong style="color: var(--text-primary);">Données &amp; simulations :</strong> Les calculs du simulateur de crédit immobilier et les estimations de frais d'acquisition (~6,5 %) sont fournis à titre purement indicatif et ne constituent pas une offre de prêt bancaire contractuelle.</p>
             </div>
         </div>
     </div>
 
     <!-- Toast Notification -->
-    <div class="toast" id="toast"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <!-- Main JavaScript Logic -->
     <script src="app.js"></script>
 </body>
 </html>
